@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1730">
+<meta name="description" content="IOTC Information Technology — professional identity profile for LIPTOID.">
+<title>LIPTOID | IOTC IT Profile</title>
+<style>
+:root{
+  color-scheme:dark;
+  --navy:#0b1730; --navy2:#12264a; --ink:#eaf0fb;
+  --muted:#9baac2; --line:rgba(180,198,226,.17);
+  --panel:rgba(18,36,68,.82); --green:#35c887;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; min-height:100vh; padding:34px 18px;
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(ellipse at 15% 0%,rgba(47,89,150,.25),transparent 42%),
+    radial-gradient(ellipse at 100% 80%,rgba(31,72,120,.18),transparent 38%),
+    #080f20;
+}
+.wrap{width:min(760px,100%);margin:auto}
+header{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:20px 22px;border:1px solid var(--line);border-radius:18px 18px 0 0;
+  background:linear-gradient(110deg,#10264b,#0b1730 70%);
+}
+.brand{display:flex;align-items:center;gap:13px}
+.logo{font-size:29px;font-weight:850;letter-spacing:1px}
+.brandline{height:34px;width:1px;background:#8193b2}
+.brand small{display:block;color:#c2cee0;font-size:11px;letter-spacing:1.6px;line-height:1.5}
+.header-tag{font-size:10px;letter-spacing:2px;color:#aebbd0;text-align:right}
+main{
+  border:1px solid var(--line);border-top:0;border-radius:0 0 18px 18px;
+  background:linear-gradient(145deg,rgba(19,38,72,.96),rgba(11,23,46,.98));
+  overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.35)
+}
+.hero{padding:34px 30px 27px;position:relative;overflow:hidden}
+.hero:after{
+  content:"";position:absolute;width:230px;height:230px;border:1px solid rgba(170,195,230,.09);
+  transform:rotate(45deg);right:-120px;top:-120px;pointer-events:none
+}
+.eyebrow{font-size:11px;letter-spacing:2.4px;color:#9eb0cc;text-transform:uppercase}
+h1{font-size:clamp(38px,8vw,58px);line-height:1;margin:13px 0 10px;letter-spacing:1.5px}
+.role{font-size:14px;color:#b8c6dc;letter-spacing:.5px}
+.status{
+  display:inline-flex;align-items:center;gap:8px;margin-top:22px;padding:7px 12px;
+  border:1px solid rgba(53,200,135,.25);border-radius:99px;background:rgba(53,200,135,.1);
+  color:#a8f0ce;font-size:12px;font-weight:650
+}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px rgba(53,200,135,.7)}
+.section{padding:24px 30px;border-top:1px solid var(--line)}
+.section-title{font-size:10px;letter-spacing:2.2px;color:#8fa3c2;margin:0 0 18px;font-weight:750}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px 24px}
+.item{min-width:0}
+.label{font-size:10px;color:#8194b3;letter-spacing:1.1px;text-transform:uppercase;margin-bottom:5px}
+.value{font-size:14px;font-weight:620;color:#e7eefb;overflow-wrap:anywhere}
+.access{
+  display:grid;grid-template-columns:1fr 1fr;gap:12px
+}
+.access-card{padding:15px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.025)}
+.access-card .value{font-size:15px}
+.domain{
+  display:flex;align-items:center;gap:14px;padding:16px;border:1px solid var(--line);
+  border-radius:12px;background:rgba(255,255,255,.025)
+}
+.server-icon{width:38px;height:38px;border-radius:10px;background:#1a3158;display:grid;place-items:center;flex:none}
+.server-icon svg{width:21px;height:21px}
+.domain strong{font-size:15px}
+footer{
+  padding:17px 30px;background:#091326;border-top:1px solid var(--line);
+  display:flex;justify-content:space-between;gap:12px;align-items:center;
+  color:#8294b2;font-size:10px;letter-spacing:1.1px
+}
+footer strong{color:#dce6f6;letter-spacing:1.5px}
+@media(max-width:520px){
+  body{padding:16px 10px}
+  header{padding:16px;border-radius:14px 14px 0 0}
+  .logo{font-size:24px}
+  .header-tag{font-size:8px;letter-spacing:1.2px}
+  .hero{padding:28px 20px 23px}
+  .section{padding:21px 20px}
+  .grid{grid-template-columns:1fr;gap:14px}
+  footer{padding:15px 20px;flex-wrap:wrap}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <div class="logo">IOTC</div>
+      <div class="brandline"></div>
+      <div><small>INFORMATION</small><small>TECHNOLOGY</small></div>
+    </div>
+    <div class="header-tag">IT DEPARTMENT<br>IDENTITY PROFILE</div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">Personnel profile / IOTC</div>
+      <h1>LIPTOID</h1>
+      <div class="role">SENIOR SYSTEM ADMINISTRATOR</div>
+      <div class="status"><span class="dot"></span> ACTIVE</div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">ORGANIZATIONAL DETAILS</h2>
+      <div class="grid">
+        <div class="item"><div class="label">Department</div><div class="value">Administrators</div></div>
+        <div class="item"><div class="label">Team</div><div class="value">IT Support</div></div>
+        <div class="item"><div class="label">Job title</div><div class="value">Senior System Administrator</div></div>
+        <div class="item"><div class="label">Employee ID</div><div class="value">IOTC-ADM-001</div></div>
+        <div class="item"><div class="label">Join date</div><div class="value">01 Jan 2024</div></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">ACCESS & CLEARANCE</h2>
+      <div class="access">
+        <div class="access-card"><div class="label">Access level</div><div class="value">Administrator</div></div>
+        <div class="access-card"><div class="label">Technical clearance</div><div class="value">Level 2</div></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">TECHNICAL DOMAIN</h2>
+      <div class="domain">
+        <div class="server-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#dce8fb" stroke-width="1.6">
+            <rect x="3.5" y="3.5" width="17" height="6" rx="1.5"/>
+            <rect x="3.5" y="14.5" width="17" height="6" rx="1.5"/>
+            <path d="M7 6.5h.01M7 17.5h.01M10 6.5h7M10 17.5h7"/>
+          </svg>
+        </div>
+        <strong>System Administration</strong>
+      </div>
+    </section>
+
+    <footer>
+      <strong>IOTC</strong>
+      <span>INFORMATION TECHNOLOGY</span>
+      <span>PROFILE · 001</span>
+    </footer>
+  </main>
+</div>
+</body>
+</html>
